@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+.cherry-bomb-one-regular {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@keyframes pulseScale{
+  0%, 100%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.15);
+  }
+}
+
+.animate-pulse-scale{
+  animation: pulseScale 2s ease-in-out infinite;
+}
